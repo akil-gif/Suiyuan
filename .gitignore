@@ -1,0 +1,32 @@
+# ---- 第三方工具、模型权重和打包产物：不进仓库，需要时按 README / CREDITS.md 重新下载 ----
+/play/
+/tests/
+/art/
+
+# tools 下只保留自己的脚本、下载清单和元数据
+/tools/*
+!/tools/studio/
+!/tools/voices/
+!/tools/*.py
+!/tools/*.ps1
+!/tools/*.gd
+!/tools/*.json
+/tools/voices/*
+!/tools/voices/*.py
+!/tools/voices/*.md
+!/tools/voices/*.txt
+
+# ---- 超过 GitHub 单文件 100 MB 限制的工程文件（可用 tools/studio 里的脚本重建）----
+/studio/library/District.blend
+/studio/library/Residents.blend
+/studio/live/geometry.bin
+/studio/source/geometry.bin
+
+# ---- 缓存、日志和备份 ----
+__pycache__/
+*.pyc
+*.log
+*.bak
+.godot/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,384 @@
+{
+  "rig": [
+    {
+      "name": "Hips",
+      "parent": -1,
+      "at": [
+        0.0,
+        0.857,
+        0.0
+      ]
+    },
+    {
+      "name": "Spine",
+      "parent": 0,
+      "at": [
+        0.0,
+        1.025,
+        0.003
+      ]
+    },
+    {
+      "name": "Chest",
+      "parent": 1,
+      "at": [
+        0.0,
+        1.257,
+        0.0
+      ]
+    },
+    {
+      "name": "Neck",
+      "parent": 2,
+      "at": [
+        0.0,
+        1.448,
+        0.018
+      ]
+    },
+    {
+      "name": "Head",
+      "parent": 3,
+      "at": [
+        0.0,
+        1.513,
+        0.042
+      ]
+    },
+    {
+      "name": "Jaw",
+      "parent": 4,
+      "at": [
+        0.0,
+        1.555,
+        0.086
+      ]
+    },
+    {
+      "name": "LeftThigh",
+      "parent": 0,
+      "at": [
+        0.096,
+        0.857,
+        0.0
+      ]
+    },
+    {
+      "name": "LeftShin",
+      "parent": 6,
+      "at": [
+        0.103,
+        0.501,
+        0.021
+      ]
+    },
+    {
+      "name": "LeftFoot",
+      "parent": 7,
+      "at": [
+        0.12,
+        0.121,
+        0.005
+      ]
+    },
+    {
+      "name": "LeftToe",
+      "parent": 8,
+      "at": [
+        0.122,
+        0.043,
+        0.132
+      ]
+    },
+    {
+      "name": "LeftClavicle",
+      "parent": 2,
+      "at": [
+        0.044,
+        1.38,
+        0.0
+      ]
+    },
+    {
+      "name": "LeftArm",
+      "parent": 10,
+      "at": [
+        0.176,
+        1.38,
+        0.0
+      ]
+    },
+    {
+      "name": "LeftForearm",
+      "parent": 11,
+      "at": [
+        0.229,
+        1.161,
+        -0.013
+      ]
+    },
+    {
+      "name": "LeftHand",
+      "parent": 12,
+      "at": [
+        0.256,
+        0.908,
+        0.047
+      ]
+    },
+    {
+      "name": "LeftFingers",
+      "parent": 13,
+      "at": [
+        0.255,
+        0.828,
+        0.056
+      ]
+    },
+    {
+      "name": "RightThigh",
+      "parent": 0,
+      "at": [
+        -0.096,
+        0.857,
+        0.0
+      ]
+    },
+    {
+      "name": "RightShin",
+      "parent": 15,
+      "at": [
+        -0.103,
+        0.501,
+        0.021
+      ]
+    },
+    {
+      "name": "RightFoot",
+      "parent": 16,
+      "at": [
+        -0.12,
+        0.121,
+        0.005
+      ]
+    },
+    {
+      "name": "RightToe",
+      "parent": 17,
+      "at": [
+        -0.122,
+        0.043,
+        0.132
+      ]
+    },
+    {
+      "name": "RightClavicle",
+      "parent": 2,
+      "at": [
+        -0.044,
+        1.38,
+        0.0
+      ]
+    },
+    {
+      "name": "RightArm",
+      "parent": 19,
+      "at": [
+        -0.176,
+        1.38,
+        0.0
+      ]
+    },
+    {
+      "name": "RightForearm",
+      "parent": 20,
+      "at": [
+        -0.229,
+        1.161,
+        -0.013
+      ]
+    },
+    {
+      "name": "RightHand",
+      "parent": 21,
+      "at": [
+        -0.256,
+        0.908,
+        0.047
+      ]
+    },
+    {
+      "name": "RightFingers",
+      "parent": 22,
+      "at": [
+        -0.255,
+        0.828,
+        0.056
+      ]
+    }
+  ],
+  "clips": {
+    "walk": {
+      "frames": 45,
+      "length": 1.0916666666666666,
+      "stride": 1.239522,
+      "source": "CMU 07_01"
+    },
+    "careful": {
+      "frames": 59,
+      "length": 1.4416666666666667,
+      "stride": 1.086447,
+      "source": "CMU 07_04"
+    },
+    "brisk": {
+      "frames": 37,
+      "length": 0.8916666666666667,
+      "stride": 1.319129,
+      "source": "CMU 07_12"
+    },
+    "stride": {
+      "frames": 46,
+      "length": 1.1166666666666667,
+      "stride": 1.133841,
+      "source": "CMU 35_03"
+    },
+    "wait": {
+      "frames": 128,
+      "length": 5.308333333333334,
+      "stride": 0.0,
+      "source": "CMU 40_10"
+    },
+    "look": {
+      "frames": 85,
+      "length": 3.5166666666666666,
+      "stride": 0.0,
+      "source": "CMU 40_10"
+    },
+    "listen": {
+      "frames": 145,
+      "length": 6.0,
+      "stride": 0.0,
+      "source": "CMU 18_08"
+    },
+    "explain": {
+      "frames": 147,
+      "length": 6.083333333333333,
+      "stride": -0.0,
+      "source": "CMU 18_08"
+    },
+    "answer": {
+      "frames": 158,
+      "length": 6.533333333333333,
+      "stride": -0.0,
+      "source": "CMU 19_08"
+    },
+    "luggage": {
+      "frames": 175,
+      "length": 7.25,
+      "stride": 0.0,
+      "source": "CMU 70_03"
+    },
+    "stir": {
+      "frames": 173,
+      "length": 7.2,
+      "stride": 0.0,
+      "source": "Suiyuan keyframes"
+    },
+    "dine": {
+      "frames": 136,
+      "length": 5.65,
+      "stride": 0.0,
+      "source": "Suiyuan keyframes"
+    },
+    "eat": {
+      "frames": 154,
+      "length": 6.4,
+      "stride": 0.0,
+      "source": "Suiyuan keyframes"
+    },
+    "mend": {
+      "frames": 129,
+      "length": 5.36,
+      "stride": 0.0,
+      "source": "Suiyuan keyframes"
+    },
+    "drive": {
+      "frames": 167,
+      "length": 6.92,
+      "stride": 0.0,
+      "source": "Suiyuan keyframes"
+    },
+    "check": {
+      "frames": 202,
+      "length": 8.4,
+      "stride": 0.0,
+      "source": "Suiyuan keyframes"
+    },
+    "sort": {
+      "frames": 137,
+      "length": 5.7,
+      "stride": 0.0,
+      "source": "Suiyuan keyframes"
+    },
+    "repair": {
+      "frames": 116,
+      "length": 4.82,
+      "stride": 0.0,
+      "source": "Suiyuan keyframes"
+    },
+    "cold": {
+      "frames": 188,
+      "length": 7.8,
+      "stride": 0.0,
+      "source": "Suiyuan keyframes"
+    },
+    "bench": {
+      "frames": 221,
+      "length": 9.19,
+      "stride": 0.0,
+      "source": "Suiyuan keyframes"
+    },
+    "clipboard": {
+      "frames": 149,
+      "length": 6.18,
+      "stride": 0.0,
+      "source": "Suiyuan keyframes"
+    },
+    "carry": {
+      "frames": 117,
+      "length": 4.84,
+      "stride": 0.0,
+      "source": "Suiyuan keyframes"
+    },
+    "tend": {
+      "frames": 152,
+      "length": 6.3,
+      "stride": 0.0,
+      "source": "Suiyuan keyframes"
+    },
+    "photo": {
+      "frames": 179,
+      "length": 7.45,
+      "stride": 0.0,
+      "source": "Suiyuan keyframes"
+    },
+    "steer": {
+      "frames": 142,
+      "length": 5.91,
+      "stride": 0.0,
+      "source": "Suiyuan keyframes"
+    },
+    "supper": {
+      "frames": 162,
+      "length": 6.728,
+      "stride": 0.0,
+      "source": "Suiyuan keyframes"
+    },
+    "savour": {
+      "frames": 179,
+      "length": 7.42,
+      "stride": 0.0,
+      "source": "Suiyuan keyframes"
+    }
+  }
+}

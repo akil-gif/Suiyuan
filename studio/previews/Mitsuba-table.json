@@ -1,0 +1,11 @@
+{
+  "version": "3.9.1",
+  "width": 1280,
+  "variant": "scalar_spectral",
+  "threads": 8,
+  "spp": 32,
+  "render_s": 24.65892619999795,
+  "total_s": 25.188916800001607,
+  "shape_count": 20,
+  "triangles": 161680
+}
